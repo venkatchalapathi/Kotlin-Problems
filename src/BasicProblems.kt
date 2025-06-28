@@ -1,3 +1,5 @@
+import kotlin.system.measureNanoTime
+
 fun main() {
     println(checkEvenOrOdd(22))
 
@@ -6,6 +8,11 @@ fun main() {
     println(revWithoutFn("Hello"))
 
     println(rev2("Hello"))
+
+    val time = measureNanoTime {
+        println(rev2("Venkat Chalapathi"))
+    }
+    println("Execution Time: $time ns")
 }
 
 fun checkEvenOrOdd(i:Int): String{
