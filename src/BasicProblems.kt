@@ -13,6 +13,8 @@ fun main() {
         println(rev2("Venkat Chalapathi"))
     }
     println("Execution Time: $time ns")
+
+    printMemoryUsage()
 }
 
 fun checkEvenOrOdd(i:Int): String{
@@ -36,4 +38,10 @@ fun rev2(s: String): String{
         a.append(s[i])
     }
     return a.toString()
+}
+
+fun printMemoryUsage() {
+    val runtime = Runtime.getRuntime()
+    val usedMemInKB = (runtime.totalMemory() - runtime.freeMemory()) / 1024
+    println("Used memory: ${usedMemInKB} KB")
 }
