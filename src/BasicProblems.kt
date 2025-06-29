@@ -15,6 +15,8 @@ fun main() {
     println("Execution Time: $time ns")
 
     printMemoryUsage()
+
+    println(isPalindrome("amma"))
 }
 
 fun checkEvenOrOdd(i:Int): String{
@@ -44,4 +46,8 @@ fun printMemoryUsage() {
     val runtime = Runtime.getRuntime()
     val usedMemInKB = (runtime.totalMemory() - runtime.freeMemory()) / 1024
     println("Used memory: ${usedMemInKB} KB")
+}
+
+fun isPalindrome(s: String): Boolean{
+    return (s == s.reversed())
 }
