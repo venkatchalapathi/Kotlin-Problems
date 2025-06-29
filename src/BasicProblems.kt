@@ -1,3 +1,4 @@
+import kotlin.math.max
 import kotlin.system.measureNanoTime
 
 fun main() {
@@ -17,6 +18,8 @@ fun main() {
     printMemoryUsage()
 
     println(isPalindrome("amma"))
+
+    println(maxOfThree(122,23,43))
 }
 
 fun checkEvenOrOdd(i:Int): String{
@@ -50,4 +53,8 @@ fun printMemoryUsage() {
 
 fun isPalindrome(s: String): Boolean{
     return (s == s.reversed())
+}
+
+fun maxOfThree(i1:Int,i2:Int,i3:Int):Int{
+    return max(max(i1,i2),i3)
 }
