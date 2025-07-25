@@ -20,6 +20,8 @@ fun main() {
     println(isPalindrome("amma"))
 
     println(maxOfThree(122,23,43))
+
+//    println(reve())
 }
 
 fun checkEvenOrOdd(i:Int): String{
@@ -57,4 +59,8 @@ fun isPalindrome(s: String): Boolean{
 
 fun maxOfThree(i1:Int,i2:Int,i3:Int):Int{
     return max(max(i1,i2),i3)
+}
+
+fun String.reve(s:String): String{
+    return this.reversed()
 }

@@ -1,2 +1,6 @@
-class ScopedFunctions {
+fun main() {
+
+    //Let
+//    var
 }
+
