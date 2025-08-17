@@ -11,9 +11,9 @@
 
 fun main() {
 
-    val list = listOf<Int>(1,2,3,4,5,6)
+    val list = mutableListOf<Int>(1,2,3,4,5,6)
 
-    println(reverseList1(list))
+    println(reverseList2(list))
 
 }
 
@@ -27,4 +27,28 @@ fun reverseList1(list: List<Int>) : List<Int>{
         temp.add(list[i])
     }
     return temp
+}
+
+fun reverseList2(list: MutableList<Int>): List<Int>{
+    var start = 0
+    var end = list.size - 1
+    while (start < end){
+        val temp = list[start]
+        list[start] = list[end]
+        list[end] = temp
+        start++
+        end--
+    }
+    return list
+}
+
+// Problem 2: Find Max Element —
+fun maxOfList(list: List<Int>): Int{
+    var max = 0
+    for(i in list) {
+        if (max < i) {
+            max = i
+        }
+    }
+    return max
 }
