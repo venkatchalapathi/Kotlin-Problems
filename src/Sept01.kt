@@ -5,5 +5,3 @@
 fun main() {
 
 }
-
-fun
