@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Kotlin-Problems.iml" filepath="$PROJECT_DIR$/Kotlin-Problems.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Python-Problems-DSA/Python-Problems-DSA.iml" filepath="$PROJECT_DIR$/Python-Problems-DSA/Python-Problems-DSA.iml" />
     </modules>
   </component>
 </project>
