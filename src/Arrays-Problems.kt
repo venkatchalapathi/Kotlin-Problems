@@ -9,11 +9,23 @@
 *
 * */
 
+fun testkotlin(){
+    var lis = listOf(1,2,3,4,5)
+    var finallist = lis.map{
+        if(it%2 == 0) it*2 else it*3 }
+    print(finallist)
+}
+
 fun main() {
 
-    val list = mutableListOf<Int>(1,2,3,4,5,6)
+//    val list = mutableListOf<Int>(1,2,3,4,5,6)
+//
+//    println(reverseList2(list))
 
-    println(reverseList2(list))
+//    val res = calculate(10,20){x,y-> x+y}
+//    print(res)
+
+    testkotlin()
 
 }
 
@@ -51,4 +63,7 @@ fun maxOfList(list: List<Int>): Int{
         }
     }
     return max
+}
+fun calculate(x:Int,y:Int,add:(Int,Int)-> Int):Int{
+    return add(x,y)
 }
